@@ -2,7 +2,7 @@
 
 An interactive 3-page Excel dashboard that analyzes **119,390 hotel bookings** (July 2015 – August 2017) across a City Hotel and a Resort Hotel. It covers revenue, cancellations, and guest behavior, and it is built with **Power Query**, the **Data Model (DAX measures)**, **PivotTables**, and **Slicers**.
 
-![Dashboard overview](images/page1_overview.png)
+![Dashboard overview](Hotel_Booking_Dashboard.png)
 
 ---
 
@@ -25,21 +25,21 @@ An interactive 3-page Excel dashboard that analyzes **119,390 hotel bookings** (
 
 Charts: Revenue Trend, Booking Status (Cancelled vs Not Cancelled), Bookings by Hotel, Revenue by Hotel, Top 10 Countries.
 
-![Page 1](images/page1_overview.png)
+![Page 1](Hotel_Booking_Dashboard.png)
 
 ### 2. Cancellation Analysis
 KPIs: Cancellation Rate, Lost Revenue, Cancelled Bookings (44,224), No-Show Rate (1.01%).
 
 Charts: Cancellation by Lead Time, Payment Risk, Cancellation by Deposit Type, Special Requests vs Cancellation, Booking Changes vs Cancellation, Cancellation by Market Segment.
 
-![Page 2](images/page2_cancellation.png)
+![Page 2](Cancellation_Analysis_Dashboard.png)
 
 ### 3. Customer Analysis
 KPIs: Repeat Guest Rate (3.19%), Avg Guests per Booking (2), Avg Lead Time (104 days).
 
 Charts: Guest Types, Customer Type, Meal Plans, Repeat Guests vs Cancellation.
 
-![Page 3](images/page3_customers.png)
+![Page 3](Customer_Analysis_Dashboard.png)
 
 All pages share the same **Slicers**: Hotel, Year, Market Segment, and Guest Type.
 
@@ -117,4 +117,4 @@ Hotel booking demand dataset (Antonio, Almeida & Nunes, 2019), available on [Kag
 ## 👤 Author
 
 **Yasmin Kamal**
-[LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/yasmin-1410)
+[LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/yasmin-kamal-72286827b/)) · [GitHub](https://github.com/yasmin-1410)
