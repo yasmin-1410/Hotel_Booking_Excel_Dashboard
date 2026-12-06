@@ -117,4 +117,4 @@ Hotel booking demand dataset (Antonio, Almeida & Nunes, 2019), available on [Kag
 ## 👤 Author
 
 **Yasmin Kamal**
-[LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/yasmin-kamal-72286827b/)](https://www.linkedin.com/in/yasmin-kamal-72286827b/)) · [GitHub](https://github.com/yasmin-1410)
+[LinkedIn](https://www.linkedin.com/in/yasmin-kamal-72286827b/) · [GitHub](https://github.com/yasmin-1410)
